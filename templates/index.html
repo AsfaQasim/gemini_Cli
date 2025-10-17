@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Weather App</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🌤️ Weather App</h1>
+    <form method="POST">
+      <input type="text" name="city" placeholder="Enter city name..." required />
+      <button type="submit">Get Weather</button>
+    </form>
+
+    {% if weather %}
+    <div class="weather-box">
+      <h2>Temperature: {{ weather.temp }}</h2>
+      <p>Condition: {{ weather.condition }}</p>
+    </div>
+    {% endif %}
+  </div>
+</body>
+</html>
